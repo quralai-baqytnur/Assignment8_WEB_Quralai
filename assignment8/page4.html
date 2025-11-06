@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learnify</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="page4.css">
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark px-4">
+      <a class="navbar-brand">
+        <img src="logo.png" alt="Learnify" class="logo-img"> Learnify
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+          <li class="nav-item"><a class="nav-link" href="page2.html">COURSES</a></li>
+          <li class="nav-item"><a class="nav-link" href="page3.html">TEAM</a></li>
+          <li class="nav-item"><a class="nav-link active" href="page4.html">PRICING</a></li>
+          <li class="nav-item"><a class="nav-link" href="page5.html">SIGN IN</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <section class="pricing-section py-5">
+    <div class="container text-center">
+      <h2 class="fw-bold mb-5">Choose Your Plan</h2>
+      <div class="row justify-content-center">
+
+        <div class="col-md-4 mb-4">
+          <div class="pricing-card p-4 h-100">
+            <h3 class="plan-title">Basic</h3>
+
+            <div class="accordion" id="basicAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingBasic">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBasic">
+                    Basic includes:
+                  </button>
+                </h2>
+                <div id="collapseBasic" class="accordion-collapse collapse" data-bs-parent="#basicAccordion">
+                  <div class="accordion-body text-start">
+                    <ul>
+                      <li>Unlimited courses with video lessons, quizzes, and student discussions</li>
+                      <li>1 community with DMs and weekly digests</li>
+                      <li>5 digital downloads (e-books, workbooks, templates)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="plan-price mt-3">$36<span>/mo</span></h2>
+            <p class="old-price">$49/mo</p>
+            <div class="save-badge">Save $156</div>
+            <p class="billing-note">by billing annually</p>
+            <button class="btn-outline">Start your free trial</button>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="pricing-card popular p-4 h-100">
+            <div class="popular-badge">Most Popular!</div>
+            <h3 class="plan-title">Start</h3>
+
+            <div class="accordion" id="startAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingStart">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseStart">
+                    Start includes:
+                  </button>
+                </h2>
+                <div id="collapseStart" class="accordion-collapse collapse" data-bs-parent="#startAccordion">
+                  <div class="accordion-body text-start">
+                    <ul>
+                      <li>Everything in Basic, plus:</li>
+                      <li>Unlimited live events and coaching sessions with Zoom integration</li>
+                      <li>Certificates, assignments and compliance tools</li>
+                      <li>Advanced sales tools (bundles, upsells, payment plans)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="plan-price mt-3">$74<span>/mo</span></h2>
+            <p class="old-price">$99/mo</p>
+            <div class="save-badge">Save $300</div>
+            <p class="billing-note">by billing annually</p>
+            <button class="btn-yellow">Start your free trial</button>
+          </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+          <div class="pricing-card p-4 h-100">
+            <h3 class="plan-title">Grow</h3>
+
+            <div class="accordion" id="growAccordion">
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="headingGrow">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseGrow">
+                    Grow includes:
+                  </button>
+                </h2>
+                <div id="collapseGrow" class="accordion-collapse collapse" data-bs-parent="#growAccordion">
+                  <div class="accordion-body text-start">
+                    <ul>
+                      <li>Everything in Start, plus:</li>
+                      <li>3 communities for audience segmentation</li>
+                      <li>White-labeling across pages and emails</li>
+                      <li>Enhanced analytics with engagement insights</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <h2 class="plan-price mt-3">$149<span>/mo</span></h2>
+            <p class="old-price">$199/mo</p>
+            <div class="save-badge">Save $600</div>
+            <p class="billing-note">by billing annually</p>
+            <button class="btn-outline">Start your free trial</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer text-white py-3 mt-auto">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4">
+          <p class="mb-0">Call center: +7 707 706 12 11</p>
+          <p class="mb-0"><a href="mailto:242395@astanait.edu.kz" class="text-white">242395@astanait.edu.kz</a></p>
+        </div>
+        <div class="col-md-4 text-center">
+          <p class="mb-0">Thank you for learning with us!</p>
+          <p class="mb-1">© 2025 | Learnify.</p>
+        </div>
+        <div class="col-md-4 text-md-end">
+          <a href="https://www.instagram.com/infologia.kz" target="_blank" class="text-white me-3">
+            <i class="fab fa-instagram" style="font-size: 30px;"></i>
+          </a>
+          <a href="https://youtube.com/@infologiakz" target="_blank" class="text-white">
+            <i class="fab fa-youtube" style="font-size: 30px;"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="page4.js"></script>
+</body>
+</html>

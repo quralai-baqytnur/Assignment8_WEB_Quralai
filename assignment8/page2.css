@@ -1,0 +1,210 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: #696FC7;
+    padding: 0 20px;
+    height: 100px;
+}
+
+.navbar-brand {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.logo-img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.nav-link {
+    color: white;
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #f8f9fa;
+    text-decoration: underline;
+}
+
+.footer {
+    background-color: #696FC7;
+    height: auto;
+}
+
+.footer a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer a:hover {
+    color: #f8f9fa;
+    text-decoration: underline;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #f8f9fa;
+}
+
+.media-frame {
+    background: linear-gradient(180deg, #784cd5 0%, #8648d1 20%, #e9ecef 100%);
+    border-radius: 20px;
+}
+
+.course-shot img {
+    object-fit: cover;
+    height: 420px;
+}
+
+.feature-list li {
+    position: relative;
+    padding-left: 28px;
+    margin: 10px 0;
+    font-size: 1.05rem;
+}
+
+.feature-list li::before {
+    content: "→";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #0f457a;
+    font-weight: 700;
+}
+
+.start-btn {
+    background-color: #4CAF50;
+    border: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.start-btn:hover {
+    background-color: #45a049;
+    transform: translateY(-2px);
+}
+
+.highlight {
+  box-shadow: 0 0 20px #4CAF50;
+  transition: box-shadow 0.3s ease;
+}
+
+@media (max-width: 992px) {
+    .navbar {
+        height: 80px;
+        padding: 0 16px;
+    }
+
+    .navbar-brand {
+        font-size: 1.6rem;
+    }
+
+    .logo-img {
+        height: 40px;
+    }
+
+    .course-shot img {
+        height: 360px;
+    }
+
+    .feature-list li {
+        font-size: 1rem;
+    }
+
+    .container .row {
+        row-gap: 24px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        height: auto;
+        padding: 8px 12px;
+    }
+
+    .navbar-brand {
+        font-size: 1.4rem;
+    }
+
+    .logo-img {
+        height: 36px;
+    }
+
+    section h2 {
+        text-align: center;
+    }
+
+    section p,
+    .feature-list {
+        text-align: center;
+    }
+
+    .feature-list li {
+        padding-left: 0;
+    }
+
+    .feature-list li::before {
+        display: none;
+    }
+
+    .start-btn {
+        display: block;
+        margin: 0 auto;
+        margin-top: 10px;
+    }
+
+    .course-shot img {
+        height: 320px;
+    }
+
+  
+    .footer {
+        text-align: center;
+    }
+
+    .footer .text-md-end {
+        text-align: center;
+        margin-top: 8px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        padding: 8px;
+    }
+
+    section h2 {
+        font-size: 1.6rem;
+    }
+
+    section p {
+        font-size: 0.95rem;
+    }
+
+    .feature-list li {
+        font-size: 0.95rem;
+    }
+
+    .course-shot img {
+        height: 240px;
+        border-radius: 16px;
+    }
+
+    .footer p {
+        font-size: 0.9rem;
+    }
+
+    .footer i {
+        font-size: 24px ;
+    }
+}

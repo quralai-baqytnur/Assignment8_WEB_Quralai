@@ -1,0 +1,325 @@
+html, body {
+  font-family: 'Poppins', sans-serif;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+.navbar {
+  background-color: #696FC7;
+  padding: 0 20px;
+  height: 100px;
+}
+
+.navbar-brand {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.logo-img {
+  height: 50px;
+  margin-right: 10px;
+}
+
+.nav-link {
+  color: white;
+  transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #f8f9fa;
+  text-decoration: underline;
+}
+
+.nav-link.active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.footer {
+  background-color: #696FC7;
+  height: auto;
+}
+
+.footer a {
+  text-decoration: none;
+  color: white;
+}
+
+.footer a:hover {
+  color: #f8f9fa;
+  text-decoration: underline;
+}
+
+.pricing-section {
+  background-color: #fdfaf7;
+  color: #2b1b1b;
+}
+
+.pricing-card {
+  border: 1px solid #d1cfcf;
+  border-radius: 10px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.pricing-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+.plan-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.plan-price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.plan-price span {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #888;
+}
+
+.save-badge {
+  background-color: #2b1b1b;
+  color: white;
+  font-weight: 600;
+  border-radius: 25px;
+  display: inline-block;
+  padding: 5px 15px;
+  margin-top: 15px;
+}
+
+.billing-note {
+  color: #6c6c6c;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+.btn-outline, .btn-yellow {
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn-outline {
+  border: 1px solid #2b1b1b;
+  background: transparent;
+  color: #2b1b1b;
+}
+
+.btn-outline:hover {
+  background-color: #2b1b1b;
+  color: white;
+}
+
+.btn-yellow {
+  background-color: #7c81d3;
+  color: #2b1b1b;
+  border: none;
+}
+
+.btn-yellow:hover {
+  background-color: #8f92c1;
+}
+
+.popular {
+  border: 2px solid #d95f5f;
+  position: relative;
+}
+
+.popular-badge {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #d95f5f;
+  color: white;
+  font-weight: bold;
+  padding: 8px 18px;
+  border-radius: 8px 8px 0 0;
+}
+
+.accordion {
+  background-color: transparent;
+  border: none;
+}
+
+.accordion-item {
+  background-color: transparent;
+  border: none;
+}
+
+.accordion-button {
+  background-color: #f4f4f8;
+  color: #2b1b1b;
+  font-weight: 600;
+  border-radius: 6px;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.accordion-button:hover {
+  background-color: #e9e9ef;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #696FC7;
+  color: #fff;
+}
+
+.accordion-body {
+  background-color: white;
+  font-size: 0.95rem;
+  padding-left: 15px;
+}
+
+.accordion-body ul {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.accordion-body li {
+  margin-bottom: 5px;
+}
+
+@media (max-width: 992px) {
+  .navbar {
+    height: 80px;
+    padding: 0 16px;
+  }
+
+  .navbar-brand {
+    font-size: 1.6rem;
+  }
+
+  .logo-img {
+    height: 40px;
+  }
+
+  .plan-title {
+    font-size: 1.6rem;
+  }
+
+  .plan-price {
+    font-size: 2.1rem;
+  }
+
+  .pricing-card {
+    padding: 20px;
+  }
+
+  .container .row {
+    row-gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    height: auto;
+    padding: 8px 12px;
+  }
+
+  .navbar-brand {
+    font-size: 1.4rem;
+  }
+
+  .logo-img {
+    height: 36px;
+  }
+
+  .pricing-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .pricing-card {
+    max-width: 360px;
+    margin: 0 auto 20px;
+  }
+
+  .plan-price {
+    font-size: 2rem;
+  }
+
+  .billing-note {
+    margin-bottom: 16px;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer .text-md-end {
+    text-align: center ;
+    margin-top: 8px;
+  }
+}
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 8px;
+  }
+
+  .pricing-section {
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .pricing-section h2 {
+    font-size: 1.6rem;
+  }
+
+  .plan-title {
+    font-size: 1.4rem;
+  }
+
+  .plan-price {
+    font-size: 1.8rem;
+  }
+
+  .plan-price span {
+    font-size: 1rem;
+  }
+
+  .old-price {
+    font-size: 0.9rem;
+  }
+
+  .save-badge {
+    font-size: 0.85rem;
+    padding: 4px 12px;
+  }
+
+  .btn-outline,
+  .btn-yellow {
+    width: 100%;
+    padding: 10px 16px;
+  }
+
+  .pricing-card {
+    max-width: 320px;
+    padding: 16px;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+
+  .footer i {
+    font-size: 24px ;
+  }
+}
